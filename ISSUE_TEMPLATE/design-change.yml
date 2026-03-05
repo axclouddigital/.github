@@ -1,0 +1,33 @@
+name: Design / UI Change
+description: Something should look or feel different
+labels: ["design"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What should change?
+      description: Describe what you'd like to look or work differently.
+      placeholder: "e.g. The provider cards are too tall on mobile - can we make them more compact?"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the site?
+      options:
+        - Search / Map page
+        - Provider profile page
+        - Provider portal / dashboard
+        - Claim flow / onboarding
+        - Billing / plans
+        - Mobile experience
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or mockups
+      description: Drag and drop screenshots showing the current state, and any mockups or examples of what you'd prefer.
+    validations:
+      required: false

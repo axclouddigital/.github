@@ -1,0 +1,41 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like?
+      description: Describe the feature in your own words. What should it do? Where should it appear?
+      placeholder: "e.g. Add a button on the provider card that lets users save providers to a favourites list"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the site?
+      options:
+        - Search / Map page
+        - Provider profile page
+        - Provider portal / dashboard
+        - Claim flow / onboarding
+        - Billing / plans
+        - Mobile experience
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Why is this important?
+      description: Who benefits and why? Any context that helps prioritise this.
+      placeholder: "e.g. Participants often search multiple times and lose track of providers they liked"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or examples
+      description: Drag and drop screenshots, mockups, or links to examples from other sites.
+    validations:
+      required: false

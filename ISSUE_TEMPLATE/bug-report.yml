@@ -1,0 +1,56 @@
+name: Bug Report
+description: Something isn't working right
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong. What did you expect to happen instead?
+      placeholder: "e.g. I clicked 'Send Enquiry' but nothing happened and the button stayed greyed out"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we see this bug? List the steps.
+      placeholder: |
+        1. Go to a provider profile
+        2. Click "Contact"
+        3. Fill in the form and click Send
+        4. Nothing happens
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the site?
+      options:
+        - Search / Map page
+        - Provider profile page
+        - Provider portal / dashboard
+        - Claim flow / onboarding
+        - Billing / plans
+        - Mobile experience
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: What device?
+      options:
+        - Phone
+        - Tablet
+        - Desktop
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop a screenshot or screen recording showing the issue.
+    validations:
+      required: false
